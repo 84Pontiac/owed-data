@@ -1,381 +1,820 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-21",
   "settlements": [
     {
       "id": "merchant-law-glgi-retainers",
-      "title": { "en": "Merchant Law GLGI Retainer Refunds", "fr": "Remboursement des provisions Merchant Law (GLGI)" },
-      "eligibility": { "en": "You paid Merchant Law Group a retainer or contribution for the planned Global Learning Gifting Initiative class action (or Piett v. Global Learning Group) and were not refunded.", "fr": "Vous avez versé une provision ou une contribution à Merchant Law Group pour le recours collectif prévu contre Global Learning Gifting Initiative (ou Piett c. Global Learning Group) et n'avez pas été remboursé." },
-      "payout": { "en": "Share of a $1.45M fund. Class counsel estimate about half of each retainer back if everyone claims.", "fr": "Part d'un fonds de 1,45 M$. Les avocats estiment environ la moitié de chaque provision si tous réclament." },
-      "proof": { "en": "Merchant Law holds the payment records. Check the official form for any documents needed.", "fr": "Merchant Law détient les registres de paiement. Consultez le formulaire officiel pour les documents requis." },
+      "title": {
+        "en": "Merchant Law GLGI Retainer Refunds",
+        "fr": "Remboursement des provisions Merchant Law (GLGI)"
+      },
+      "eligibility": {
+        "en": "You paid Merchant Law Group a retainer or contribution for the planned Global Learning Gifting Initiative class action (or Piett v. Global Learning Group) and were not refunded.",
+        "fr": "Vous avez versé une provision ou une contribution à Merchant Law Group pour le recours collectif prévu contre Global Learning Gifting Initiative (ou Piett c. Global Learning Group) et n'avez pas été remboursé."
+      },
+      "payout": {
+        "en": "Share of a $1.45M fund. Class counsel estimate about half of each retainer back if everyone claims.",
+        "fr": "Part d'un fonds de 1,45 M$. Les avocats estiment environ la moitié de chaque provision si tous réclament."
+      },
+      "proof": {
+        "en": "Merchant Law holds the payment records. Check the official form for any documents needed.",
+        "fr": "Merchant Law détient les registres de paiement. Consultez le formulaire officiel pour les documents requis."
+      },
       "deadline": "2027-01-04",
       "noReceipts": false,
       "pendingApproval": true,
-      "region": "CA",
       "excludes": [],
       "category": "consumer",
       "administrator": "Class counsel (Mayer)",
-      "claimURL": "https://mayerclassaction.com/claim/"
+      "claimURL": "https://mayerclassaction.com/claim/",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "Merchant Law client"
+      ],
+      "maxPayout": null
     },
     {
       "id": "manitoba-childrens-special-allowance",
-      "title": { "en": "Manitoba Children's Special Allowance", "fr": "Allocation spéciale pour enfants du Manitoba" },
-      "eligibility": { "en": "You were a provincially funded child in the care of a Manitoba Child and Family Services agency between Jan 1, 2005 and Mar 31, 2019. You don't need to live in Manitoba now.", "fr": "Vous étiez un enfant pris en charge par un office des Services à l'enfant et à la famille du Manitoba entre le 1er janv. 2005 et le 31 mars 2019. Il n'est pas nécessaire d'habiter au Manitoba." },
-      "payout": { "en": "Based on months in care. A one-time $150 if every placement was under 30 days.", "fr": "Selon le nombre de mois de prise en charge. 150 $ si chaque placement a duré moins de 30 jours." },
-      "proof": { "en": "No proof of time in care. One government photo ID (or a guarantor declaration).", "fr": "Aucune preuve de prise en charge. Une pièce d'identité avec photo (ou une déclaration de répondant)." },
+      "title": {
+        "en": "Manitoba Children's Special Allowance",
+        "fr": "Allocation spéciale pour enfants du Manitoba"
+      },
+      "eligibility": {
+        "en": "You were a provincially funded child in the care of a Manitoba Child and Family Services agency between Jan 1, 2005 and Mar 31, 2019. You don't need to live in Manitoba now.",
+        "fr": "Vous étiez un enfant pris en charge par un office des Services à l'enfant et à la famille du Manitoba entre le 1er janv. 2005 et le 31 mars 2019. Il n'est pas nécessaire d'habiter au Manitoba."
+      },
+      "payout": {
+        "en": "Based on months in care. A one-time $150 if every placement was under 30 days.",
+        "fr": "Selon le nombre de mois de prise en charge. 150 $ si chaque placement a duré moins de 30 jours."
+      },
+      "proof": {
+        "en": "No proof of time in care. One government photo ID (or a guarantor declaration).",
+        "fr": "Aucune preuve de prise en charge. Une pièce d'identité avec photo (ou une déclaration de répondant)."
+      },
       "deadline": "2027-01-05",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "MB",
       "excludes": [],
       "category": "government",
       "administrator": "CSA Settlement",
-      "claimURL": "https://www.csasettlement.com/submit-a-claim"
+      "claimURL": "https://www.csasettlement.com/submit-a-claim",
+      "regions": [
+        "MB"
+      ],
+      "tags": [],
+      "maxPayout": null
     },
     {
       "id": "bc-separate-confinement",
-      "title": { "en": "B.C. Correctional Centre Segregation", "fr": "Isolement dans les centres correctionnels de la C.-B." },
-      "eligibility": { "en": "You were held in separate confinement or segregation in a B.C. correctional centre between Apr 18, 2005 and Oct 22, 2025, for 15+ straight days or while you had a diagnosed mental illness.", "fr": "Vous avez été placé en isolement dans un centre correctionnel de la C.-B. entre le 18 avril 2005 et le 22 oct. 2025, pendant 15 jours consécutifs ou plus, ou alors que vous aviez une maladie mentale diagnostiquée." },
-      "payout": { "en": "$3,000 to $6,000 base, up to $91,000 with a serious harms award.", "fr": "De 3 000 $ à 6 000 $ de base, jusqu'à 91 000 $ avec indemnité pour préjudice grave." },
-      "proof": { "en": "No proof needed for the base payment.", "fr": "Aucune preuve requise pour le paiement de base." },
+      "title": {
+        "en": "B.C. Correctional Centre Segregation",
+        "fr": "Isolement dans les centres correctionnels de la C.-B."
+      },
+      "eligibility": {
+        "en": "You were held in separate confinement or segregation in a B.C. correctional centre between Apr 18, 2005 and Oct 22, 2025, for 15+ straight days or while you had a diagnosed mental illness.",
+        "fr": "Vous avez été placé en isolement dans un centre correctionnel de la C.-B. entre le 18 avril 2005 et le 22 oct. 2025, pendant 15 jours consécutifs ou plus, ou alors que vous aviez une maladie mentale diagnostiquée."
+      },
+      "payout": {
+        "en": "$3,000 to $6,000 base, up to $91,000 with a serious harms award.",
+        "fr": "De 3 000 $ à 6 000 $ de base, jusqu'à 91 000 $ avec indemnité pour préjudice grave."
+      },
+      "proof": {
+        "en": "No proof needed for the base payment.",
+        "fr": "Aucune preuve requise pour le paiement de base."
+      },
       "deadline": "2027-01-11",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "BC",
       "excludes": [],
       "category": "government",
       "administrator": "Proactio",
-      "claimURL": "https://bcsegregation.proactio.ca"
+      "claimURL": "https://bcsegregation.proactio.ca",
+      "regions": [
+        "BC"
+      ],
+      "tags": [],
+      "maxPayout": 91000
     },
     {
       "id": "aviva-business-interruption",
-      "title": { "en": "Aviva COVID-19 Business Interruption", "fr": "Aviva – Pertes d'exploitation COVID-19" },
-      "eligibility": { "en": "Businesses with an Aviva policy that had restricted access or negative publicity coverage (Mar 2020 to Aug 2021) and made a COVID-19 business interruption claim before Aug 26, 2025.", "fr": "Entreprises assurées par Aviva avec garantie d'accès restreint ou de publicité négative (mars 2020 à août 2021) ayant présenté une réclamation pour pertes d'exploitation COVID-19 avant le 26 août 2025." },
-      "payout": { "en": "Flat $15,000 through the simplified process, or your actual income loss.", "fr": "15 000 $ forfaitaires par le processus simplifié, ou votre perte de revenu réelle." },
-      "proof": { "en": "No proof for the $15,000 simplified claim. Income-loss claims need 2019–2021 financial records.", "fr": "Aucune preuve pour la réclamation simplifiée de 15 000 $. Les réclamations pour perte de revenu exigent les états financiers 2019–2021." },
+      "title": {
+        "en": "Aviva COVID-19 Business Interruption",
+        "fr": "Aviva – Pertes d'exploitation COVID-19"
+      },
+      "eligibility": {
+        "en": "Businesses with an Aviva policy that had restricted access or negative publicity coverage (Mar 2020 to Aug 2021) and made a COVID-19 business interruption claim before Aug 26, 2025.",
+        "fr": "Entreprises assurées par Aviva avec garantie d'accès restreint ou de publicité négative (mars 2020 à août 2021) ayant présenté une réclamation pour pertes d'exploitation COVID-19 avant le 26 août 2025."
+      },
+      "payout": {
+        "en": "Flat $15,000 through the simplified process, or your actual income loss.",
+        "fr": "15 000 $ forfaitaires par le processus simplifié, ou votre perte de revenu réelle."
+      },
+      "proof": {
+        "en": "No proof for the $15,000 simplified claim. Income-loss claims need 2019–2021 financial records.",
+        "fr": "Aucune preuve pour la réclamation simplifiée de 15 000 $. Les réclamations pour perte de revenu exigent les états financiers 2019–2021."
+      },
       "deadline": "2027-01-18",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "business",
       "administrator": "BDO Canada",
-      "claimURL": "https://www.avivacanadaclassaction.bdo.ca"
+      "claimURL": "https://www.avivacanadaclassaction.bdo.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "business owner",
+        "Aviva"
+      ],
+      "maxPayout": 15000
     },
     {
       "id": "gc-online-account-breach",
-      "title": { "en": "Government of Canada Online Account Breach (GCKey/CRA)", "fr": "Atteinte aux comptes en ligne du gouvernement du Canada (CléGC/ARC)" },
-      "eligibility": { "en": "Your CRA, My Service Canada or GCKey account was accessed without authorization in the 2020 breaches, and your name is on the administrator's list.", "fr": "Votre compte ARC, Mon dossier Service Canada ou CléGC a fait l'objet d'un accès non autorisé lors des atteintes de 2020, et votre nom figure sur la liste de l'administrateur." },
-      "payout": { "en": "Up to $80 for access, up to $200 for fraud, up to $5,000 for documented expenses.", "fr": "Jusqu'à 80 $ pour un accès, 200 $ pour une fraude, 5 000 $ pour des dépenses documentées." },
-      "proof": { "en": "No documents for the $80 and $200 tiers. The $5,000 tier needs receipts.", "fr": "Aucun document pour les volets de 80 $ et 200 $. Le volet de 5 000 $ exige des reçus." },
+      "title": {
+        "en": "Government of Canada Online Account Breach (GCKey/CRA)",
+        "fr": "Atteinte aux comptes en ligne du gouvernement du Canada (CléGC/ARC)"
+      },
+      "eligibility": {
+        "en": "Your CRA, My Service Canada or GCKey account was accessed without authorization in the 2020 breaches, and your name is on the administrator's list.",
+        "fr": "Votre compte ARC, Mon dossier Service Canada ou CléGC a fait l'objet d'un accès non autorisé lors des atteintes de 2020, et votre nom figure sur la liste de l'administrateur."
+      },
+      "payout": {
+        "en": "Up to $80 for access, up to $200 for fraud, up to $5,000 for documented expenses.",
+        "fr": "Jusqu'à 80 $ pour un accès, 200 $ pour une fraude, 5 000 $ pour des dépenses documentées."
+      },
+      "proof": {
+        "en": "No documents for the $80 and $200 tiers. The $5,000 tier needs receipts.",
+        "fr": "Aucun document pour les volets de 80 $ et 200 $. Le volet de 5 000 $ exige des reçus."
+      },
       "deadline": "2027-02-03",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "privacy",
       "administrator": "KPMG",
-      "claimURL": "https://www.breachsettlementcanada.kpmg.ca"
+      "claimURL": "https://www.breachsettlementcanada.kpmg.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "CRA or GCKey account",
+        "data breach notice"
+      ],
+      "maxPayout": 5000
     },
     {
       "id": "apple-gift-card-scam",
-      "title": { "en": "Apple Gift Card Scam", "fr": "Fraude aux cartes-cadeaux Apple" },
-      "eligibility": { "en": "In Canada, you bought an iTunes, App Store or Apple Music gift card (2016 to Sep 16, 2026), gave the code to a scammer, weren't fully repaid, and reported the fraud.", "fr": "Au Canada, vous avez acheté une carte-cadeau iTunes, App Store ou Apple Music (2016 au 16 sept. 2026), donné le code à un fraudeur, n'avez pas été remboursé entièrement et avez signalé la fraude." },
-      "payout": { "en": "Varies. Shared in proportion to your loss if you reported it to Apple; flat amounts otherwise.", "fr": "Variable. Partagé selon la perte si signalé à Apple; montants fixes sinon." },
-      "proof": { "en": "Government ID, proof of purchase and proof you reported the fraud.", "fr": "Pièce d'identité, preuve d'achat et preuve du signalement de la fraude." },
+      "title": {
+        "en": "Apple Gift Card Scam",
+        "fr": "Fraude aux cartes-cadeaux Apple"
+      },
+      "eligibility": {
+        "en": "In Canada, you bought an iTunes, App Store or Apple Music gift card (2016 to Sep 16, 2026), gave the code to a scammer, weren't fully repaid, and reported the fraud.",
+        "fr": "Au Canada, vous avez acheté une carte-cadeau iTunes, App Store ou Apple Music (2016 au 16 sept. 2026), donné le code à un fraudeur, n'avez pas été remboursé entièrement et avez signalé la fraude."
+      },
+      "payout": {
+        "en": "Varies. Shared in proportion to your loss if you reported it to Apple; flat amounts otherwise.",
+        "fr": "Variable. Partagé selon la perte si signalé à Apple; montants fixes sinon."
+      },
+      "proof": {
+        "en": "Government ID, proof of purchase and proof you reported the fraud.",
+        "fr": "Pièce d'identité, preuve d'achat et preuve du signalement de la fraude."
+      },
       "deadline": "2027-02-20",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "consumer",
       "administrator": "Verita Global",
-      "claimURL": "https://www.giftcardsettlement.ca"
+      "claimURL": "https://www.giftcardsettlement.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "Apple",
+        "scam victim"
+      ],
+      "maxPayout": null
     },
     {
       "id": "indian-boarding-homes",
-      "title": { "en": "Indian Boarding Homes Program", "fr": "Programme des foyers d'hébergement pour Indiens" },
-      "eligibility": { "en": "You were placed in a private home to attend school under the Indian Boarding Homes Program between 1951 and 1992.", "fr": "Vous avez été placé dans un foyer privé pour fréquenter l'école dans le cadre du Programme des foyers d'hébergement entre 1951 et 1992." },
-      "payout": { "en": "$10,000 for placement, up to $210,000 total with abuse compensation.", "fr": "10 000 $ pour le placement, jusqu'à 210 000 $ au total avec indemnité pour sévices." },
-      "proof": { "en": "Government photo ID (or a witnessed statutory declaration).", "fr": "Pièce d'identité avec photo (ou déclaration solennelle attestée)." },
+      "title": {
+        "en": "Indian Boarding Homes Program",
+        "fr": "Programme des foyers d'hébergement pour Indiens"
+      },
+      "eligibility": {
+        "en": "You were placed in a private home to attend school under the Indian Boarding Homes Program between 1951 and 1992.",
+        "fr": "Vous avez été placé dans un foyer privé pour fréquenter l'école dans le cadre du Programme des foyers d'hébergement entre 1951 et 1992."
+      },
+      "payout": {
+        "en": "$10,000 for placement, up to $210,000 total with abuse compensation.",
+        "fr": "10 000 $ pour le placement, jusqu'à 210 000 $ au total avec indemnité pour sévices."
+      },
+      "proof": {
+        "en": "Government photo ID (or a witnessed statutory declaration).",
+        "fr": "Pièce d'identité avec photo (ou déclaration solennelle attestée)."
+      },
       "deadline": "2027-02-22",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "indigenous",
       "administrator": "Claims Administrator",
-      "claimURL": "https://boardinghomesclassaction.com/"
+      "claimURL": "https://boardinghomesclassaction.com/",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [],
+      "maxPayout": 210000
     },
     {
       "id": "nova-scotia-disability-waitlist",
-      "title": { "en": "Nova Scotia Disability Services Waitlist", "fr": "Liste d'attente des services aux personnes handicapées (N.-É.)" },
-      "eligibility": { "en": "Alive on May 4, 2022 and, after Apr 1, 1998, eligible for Nova Scotia disability services while waitlisted or placed in an institution, nursing home or hospital.", "fr": "Vivant le 4 mai 2022 et, après le 1er avril 1998, admissible aux services aux personnes handicapées de la N.-É. pendant une attente ou un placement en établissement, foyer de soins ou hôpital." },
-      "payout": { "en": "From $1,500 a month (hospital) to $15,000+ (institution), depending on class and time.", "fr": "De 1 500 $ par mois (hôpital) à 15 000 $ et plus (établissement), selon le groupe et la durée." },
-      "proof": { "en": "Government ID (or a guarantor declaration).", "fr": "Pièce d'identité (ou déclaration de répondant)." },
+      "title": {
+        "en": "Nova Scotia Disability Services Waitlist",
+        "fr": "Liste d'attente des services aux personnes handicapées (N.-É.)"
+      },
+      "eligibility": {
+        "en": "Alive on May 4, 2022 and, after Apr 1, 1998, eligible for Nova Scotia disability services while waitlisted or placed in an institution, nursing home or hospital.",
+        "fr": "Vivant le 4 mai 2022 et, après le 1er avril 1998, admissible aux services aux personnes handicapées de la N.-É. pendant une attente ou un placement en établissement, foyer de soins ou hôpital."
+      },
+      "payout": {
+        "en": "From $1,500 a month (hospital) to $15,000+ (institution), depending on class and time.",
+        "fr": "De 1 500 $ par mois (hôpital) à 15 000 $ et plus (établissement), selon le groupe et la durée."
+      },
+      "proof": {
+        "en": "Government ID (or a guarantor declaration).",
+        "fr": "Pièce d'identité (ou déclaration de répondant)."
+      },
       "deadline": "2027-03-17",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "NS",
       "excludes": [],
       "category": "government",
       "administrator": "Deloitte",
-      "claimURL": "https://www.classaction.deloitte.ca/en-CA/ns-waitlist-settlement/"
+      "claimURL": "https://www.classaction.deloitte.ca/en-CA/ns-waitlist-settlement/",
+      "regions": [
+        "NS"
+      ],
+      "tags": [],
+      "maxPayout": null
     },
     {
       "id": "cae-securities",
-      "title": { "en": "CAE Inc. Shareholders", "fr": "Actionnaires de CAE inc." },
-      "eligibility": { "en": "You bought CAE common shares between Aug 10, 2022 and May 21, 2024 and still held some between Feb 14 and May 22, 2024.", "fr": "Vous avez acheté des actions ordinaires de CAE entre le 10 août 2022 et le 21 mai 2024 et en déteniez encore entre le 14 février et le 22 mai 2024." },
-      "payout": { "en": "Pro rata by claim value. Amounts under $15 aren't paid.", "fr": "Au prorata de la valeur de la réclamation. Les montants inférieurs à 15 $ ne sont pas versés." },
-      "proof": { "en": "Photo ID plus trade confirmations or monthly statements.", "fr": "Pièce d'identité et confirmations d'opérations ou relevés mensuels." },
+      "title": {
+        "en": "CAE Inc. Shareholders",
+        "fr": "Actionnaires de CAE inc."
+      },
+      "eligibility": {
+        "en": "You bought CAE common shares between Aug 10, 2022 and May 21, 2024 and still held some between Feb 14 and May 22, 2024.",
+        "fr": "Vous avez acheté des actions ordinaires de CAE entre le 10 août 2022 et le 21 mai 2024 et en déteniez encore entre le 14 février et le 22 mai 2024."
+      },
+      "payout": {
+        "en": "Pro rata by claim value. Amounts under $15 aren't paid.",
+        "fr": "Au prorata de la valeur de la réclamation. Les montants inférieurs à 15 $ ne sont pas versés."
+      },
+      "proof": {
+        "en": "Photo ID plus trade confirmations or monthly statements.",
+        "fr": "Pièce d'identité et confirmations d'opérations ou relevés mensuels."
+      },
       "deadline": "2027-03-22",
       "noReceipts": false,
       "pendingApproval": true,
-      "region": "CA",
       "excludes": [],
       "category": "money",
       "administrator": "Verita Global",
-      "claimURL": "https://CAESecuritiesSettlement.com"
+      "claimURL": "https://CAESecuritiesSettlement.com",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "investor",
+        "CAE"
+      ],
+      "maxPayout": null
     },
     {
       "id": "saint-john-estabrooks",
-      "title": { "en": "Saint John Police (Estabrooks) Abuse", "fr": "Sévices – Police de Saint John (Estabrooks)" },
-      "eligibility": { "en": "You were sexually abused by Kenneth Estabrooks in Saint John between 1953 and 1975 while he was a city police officer. You don't need to live in New Brunswick.", "fr": "Vous avez subi des sévices sexuels de Kenneth Estabrooks à Saint John entre 1953 et 1975 alors qu'il était policier. Il n'est pas nécessaire d'habiter au N.-B." },
-      "payout": { "en": "Depends on the harm and number of claims. $16.5M fund.", "fr": "Selon le préjudice et le nombre de réclamations. Fonds de 16,5 M$." },
-      "proof": { "en": "A sworn declaration on the form plus one government photo ID.", "fr": "Une déclaration sous serment sur le formulaire et une pièce d'identité avec photo." },
+      "title": {
+        "en": "Saint John Police (Estabrooks) Abuse",
+        "fr": "Sévices – Police de Saint John (Estabrooks)"
+      },
+      "eligibility": {
+        "en": "You were sexually abused by Kenneth Estabrooks in Saint John between 1953 and 1975 while he was a city police officer. You don't need to live in New Brunswick.",
+        "fr": "Vous avez subi des sévices sexuels de Kenneth Estabrooks à Saint John entre 1953 et 1975 alors qu'il était policier. Il n'est pas nécessaire d'habiter au N.-B."
+      },
+      "payout": {
+        "en": "Depends on the harm and number of claims. $16.5M fund.",
+        "fr": "Selon le préjudice et le nombre de réclamations. Fonds de 16,5 M$."
+      },
+      "proof": {
+        "en": "A sworn declaration on the form plus one government photo ID.",
+        "fr": "Une déclaration sous serment sur le formulaire et une pièce d'identité avec photo."
+      },
       "deadline": "2027-04-13",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "NB",
       "excludes": [],
       "category": "survivors",
       "administrator": "KPMG",
-      "claimURL": "https://saintjohnclassaction.kpmg.ca"
+      "claimURL": "https://saintjohnclassaction.kpmg.ca",
+      "regions": [
+        "NB"
+      ],
+      "tags": [],
+      "maxPayout": null
     },
     {
       "id": "legion-aviva-business-income",
-      "title": { "en": "Royal Canadian Legion Branches – Aviva COVID-19", "fr": "Filiales de la Légion royale canadienne – Aviva COVID-19" },
-      "eligibility": { "en": "Legion branches and similar veterans or service groups outside B.C., insured by Aviva under the Legion program, that claimed lost income from COVID-19.", "fr": "Filiales de la Légion et groupes d'anciens combattants semblables hors C.-B., assurés par Aviva dans le programme de la Légion, ayant réclamé une perte de revenu liée à la COVID-19." },
-      "payout": { "en": "Based on documented lost business income.", "fr": "Selon la perte de revenu documentée." },
-      "proof": { "en": "Annual financial statements and other supporting documents.", "fr": "États financiers annuels et autres pièces justificatives." },
+      "title": {
+        "en": "Royal Canadian Legion Branches – Aviva COVID-19",
+        "fr": "Filiales de la Légion royale canadienne – Aviva COVID-19"
+      },
+      "eligibility": {
+        "en": "Legion branches and similar veterans or service groups outside B.C., insured by Aviva under the Legion program, that claimed lost income from COVID-19.",
+        "fr": "Filiales de la Légion et groupes d'anciens combattants semblables hors C.-B., assurés par Aviva dans le programme de la Légion, ayant réclamé une perte de revenu liée à la COVID-19."
+      },
+      "payout": {
+        "en": "Based on documented lost business income.",
+        "fr": "Selon la perte de revenu documentée."
+      },
+      "proof": {
+        "en": "Annual financial statements and other supporting documents.",
+        "fr": "États financiers annuels et autres pièces justificatives."
+      },
       "deadline": "2027-05-01",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "CA",
-      "excludes": ["BC"],
+      "excludes": [
+        "BC"
+      ],
       "category": "business",
       "administrator": "MDD Forensic Accountants",
-      "claimURL": "mailto:legionclassaction@mdd.com"
+      "claimURL": "mailto:legionclassaction@mdd.com",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "business owner",
+        "Aviva"
+      ],
+      "maxPayout": null
     },
     {
       "id": "aviva-denturist",
-      "title": { "en": "Ontario Denturists – Aviva COVID-19", "fr": "Denturologistes de l'Ontario – Aviva COVID-19" },
-      "eligibility": { "en": "Denturist practices insured by Aviva through the Denturist Association of Ontario program that claimed lost income from COVID-19 closures.", "fr": "Cliniques de denturologie assurées par Aviva par l'entremise de l'Association des denturologistes de l'Ontario ayant réclamé une perte de revenu liée aux fermetures COVID-19." },
-      "payout": { "en": "Share of a $6.86M fund.", "fr": "Part d'un fonds de 6,86 M$." },
-      "proof": { "en": "Annual financial statements and other supporting documents.", "fr": "États financiers annuels et autres pièces justificatives." },
+      "title": {
+        "en": "Ontario Denturists – Aviva COVID-19",
+        "fr": "Denturologistes de l'Ontario – Aviva COVID-19"
+      },
+      "eligibility": {
+        "en": "Denturist practices insured by Aviva through the Denturist Association of Ontario program that claimed lost income from COVID-19 closures.",
+        "fr": "Cliniques de denturologie assurées par Aviva par l'entremise de l'Association des denturologistes de l'Ontario ayant réclamé une perte de revenu liée aux fermetures COVID-19."
+      },
+      "payout": {
+        "en": "Share of a $6.86M fund.",
+        "fr": "Part d'un fonds de 6,86 M$."
+      },
+      "proof": {
+        "en": "Annual financial statements and other supporting documents.",
+        "fr": "États financiers annuels et autres pièces justificatives."
+      },
       "deadline": "2027-05-01",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "ON",
       "excludes": [],
       "category": "business",
       "administrator": "MDD Forensic Accountants",
-      "claimURL": "mailto:denturistclassaction@mdd.com"
+      "claimURL": "mailto:denturistclassaction@mdd.com",
+      "regions": [
+        "ON"
+      ],
+      "tags": [
+        "business owner",
+        "Aviva"
+      ],
+      "maxPayout": null
     },
     {
       "id": "capital-one-2019-breach",
-      "title": { "en": "Capital One 2019 Data Breach", "fr": "Atteinte aux données de Capital One (2019)" },
-      "eligibility": { "en": "Canadian residents outside Quebec who applied for or held a Capital One card and got a letter saying their information may have been accessed in 2019.", "fr": "Résidents canadiens hors Québec ayant demandé ou détenu une carte Capital One et reçu une lettre indiquant que leurs données ont pu être consultées en 2019." },
-      "payout": { "en": "Up to $200 for lost time ($275 if your SIN was exposed), up to $50 in card fees, up to $25,000 for out-of-pocket costs.", "fr": "Jusqu'à 200 $ pour le temps perdu (275 $ si votre NAS a été exposé), 50 $ de frais de carte, 25 000 $ de dépenses." },
-      "proof": { "en": "See the claim form. Out-of-pocket claims need receipts.", "fr": "Voir le formulaire. Les dépenses exigent des reçus." },
+      "title": {
+        "en": "Capital One 2019 Data Breach",
+        "fr": "Atteinte aux données de Capital One (2019)"
+      },
+      "eligibility": {
+        "en": "Canadian residents outside Quebec who applied for or held a Capital One card and got a letter saying their information may have been accessed in 2019.",
+        "fr": "Résidents canadiens hors Québec ayant demandé ou détenu une carte Capital One et reçu une lettre indiquant que leurs données ont pu être consultées en 2019."
+      },
+      "payout": {
+        "en": "Up to $200 for lost time ($275 if your SIN was exposed), up to $50 in card fees, up to $25,000 for out-of-pocket costs.",
+        "fr": "Jusqu'à 200 $ pour le temps perdu (275 $ si votre NAS a été exposé), 50 $ de frais de carte, 25 000 $ de dépenses."
+      },
+      "proof": {
+        "en": "See the claim form. Out-of-pocket claims need receipts.",
+        "fr": "Voir le formulaire. Les dépenses exigent des reçus."
+      },
       "deadline": "2027-05-23",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "CA",
-      "excludes": ["QC"],
+      "excludes": [
+        "QC"
+      ],
       "category": "privacy",
       "administrator": "Claims Administrator",
-      "claimURL": "https://www.capitalone2019classaction.ca"
+      "claimURL": "https://www.capitalone2019classaction.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "Capital One",
+        "data breach notice"
+      ],
+      "maxPayout": 25000
     },
     {
       "id": "emsb-baugniet",
-      "title": { "en": "English Montréal School Board (Baugniet) Abuse", "fr": "Commission scolaire English-Montréal (Baugniet) – Sévices" },
-      "eligibility": { "en": "You were sexually abused as a minor by Phillip (Hart) Baugniet at Lachine High, Victoria School or FACE School in Montréal, 1966–1991.", "fr": "Vous avez subi, mineur, des sévices sexuels de Phillip (Hart) Baugniet à Lachine High, Victoria School ou l'école FACE à Montréal, 1966–1991." },
-      "payout": { "en": "Set by an adjudicator based on severity. Total fund $3.4M to $8.7M.", "fr": "Fixé par un arbitre selon la gravité. Fonds total de 3,4 M$ à 8,7 M$." },
-      "proof": { "en": "Government ID and proof of enrolment if you have it.", "fr": "Pièce d'identité et preuve d'inscription si disponible." },
+      "title": {
+        "en": "English Montréal School Board (Baugniet) Abuse",
+        "fr": "Commission scolaire English-Montréal (Baugniet) – Sévices"
+      },
+      "eligibility": {
+        "en": "You were sexually abused as a minor by Phillip (Hart) Baugniet at Lachine High, Victoria School or FACE School in Montréal, 1966–1991.",
+        "fr": "Vous avez subi, mineur, des sévices sexuels de Phillip (Hart) Baugniet à Lachine High, Victoria School ou l'école FACE à Montréal, 1966–1991."
+      },
+      "payout": {
+        "en": "Set by an adjudicator based on severity. Total fund $3.4M to $8.7M.",
+        "fr": "Fixé par un arbitre selon la gravité. Fonds total de 3,4 M$ à 8,7 M$."
+      },
+      "proof": {
+        "en": "Government ID and proof of enrolment if you have it.",
+        "fr": "Pièce d'identité et preuve d'inscription si disponible."
+      },
       "deadline": "2027-05-28",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "QC",
       "excludes": [],
       "category": "survivors",
       "administrator": "Kugler Wechsler (class counsel)",
-      "claimURL": "https://kwlegal.ca/en/class-action-against-philip-hart-baugniet-face-school-victoria-school-and-lachine-high-school"
+      "claimURL": "https://kwlegal.ca/en/class-action-against-philip-hart-baugniet-face-school-victoria-school-and-lachine-high-school",
+      "regions": [
+        "QC"
+      ],
+      "tags": [],
+      "maxPayout": null
     },
     {
       "id": "ile-a-la-crosse-school",
-      "title": { "en": "Île-à-la-Crosse Boarding School", "fr": "Pensionnat d'Île-à-la-Crosse" },
-      "eligibility": { "en": "You attended the Île-à-la-Crosse Boarding/Mission School before it closed (about 1976) and were alive on Dec 9, 2003. Estates may claim.", "fr": "Vous avez fréquenté le pensionnat d'Île-à-la-Crosse avant sa fermeture (vers 1976) et étiez vivant le 9 déc. 2003. Les successions peuvent réclamer." },
-      "payout": { "en": "$10,000–$15,000 experience payment, plus up to $235,000 for serious abuse.", "fr": "Paiement d'expérience de 10 000 $ à 15 000 $, plus jusqu'à 235 000 $ pour sévices graves." },
-      "proof": { "en": "Government ID and a signed declaration of your attendance dates.", "fr": "Pièce d'identité et déclaration signée des dates de fréquentation." },
+      "title": {
+        "en": "Île-à-la-Crosse Boarding School",
+        "fr": "Pensionnat d'Île-à-la-Crosse"
+      },
+      "eligibility": {
+        "en": "You attended the Île-à-la-Crosse Boarding/Mission School before it closed (about 1976) and were alive on Dec 9, 2003. Estates may claim.",
+        "fr": "Vous avez fréquenté le pensionnat d'Île-à-la-Crosse avant sa fermeture (vers 1976) et étiez vivant le 9 déc. 2003. Les successions peuvent réclamer."
+      },
+      "payout": {
+        "en": "$10,000–$15,000 experience payment, plus up to $235,000 for serious abuse.",
+        "fr": "Paiement d'expérience de 10 000 $ à 15 000 $, plus jusqu'à 235 000 $ pour sévices graves."
+      },
+      "proof": {
+        "en": "Government ID and a signed declaration of your attendance dates.",
+        "fr": "Pièce d'identité et déclaration signée des dates de fréquentation."
+      },
       "deadline": "2027-06-01",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "SK",
       "excludes": [],
       "category": "indigenous",
       "administrator": "Deloitte",
-      "claimURL": "https://ilexsettlement.ca"
+      "claimURL": "https://ilexsettlement.ca",
+      "regions": [
+        "SK"
+      ],
+      "tags": [],
+      "maxPayout": 250000
     },
     {
       "id": "gold-silver-price-fixing",
-      "title": { "en": "Gold and Silver Price-Fixing", "fr": "Fixation des prix de l'or et de l'argent" },
-      "eligibility": { "en": "Anyone in Canada who bought, sold or traded gold or silver investments from 2004 to 2016, with at least $1,000 in transactions.", "fr": "Toute personne au Canada ayant acheté, vendu ou négocié des placements en or ou en argent de 2004 à 2016, pour au moins 1 000 $ d'opérations." },
-      "payout": { "en": "At least $30 (gold) or $20 (silver) for small traders, plus a points-based share.", "fr": "Au moins 30 $ (or) ou 20 $ (argent) pour les petits investisseurs, plus une part selon des points." },
-      "proof": { "en": "Statements, trade confirmations or invoices for each transaction.", "fr": "Relevés, confirmations ou factures pour chaque opération." },
+      "title": {
+        "en": "Gold and Silver Price-Fixing",
+        "fr": "Fixation des prix de l'or et de l'argent"
+      },
+      "eligibility": {
+        "en": "Anyone in Canada who bought, sold or traded gold or silver investments from 2004 to 2016, with at least $1,000 in transactions.",
+        "fr": "Toute personne au Canada ayant acheté, vendu ou négocié des placements en or ou en argent de 2004 à 2016, pour au moins 1 000 $ d'opérations."
+      },
+      "payout": {
+        "en": "At least $30 (gold) or $20 (silver) for small traders, plus a points-based share.",
+        "fr": "Au moins 30 $ (or) ou 20 $ (argent) pour les petits investisseurs, plus une part selon des points."
+      },
+      "proof": {
+        "en": "Statements, trade confirmations or invoices for each transaction.",
+        "fr": "Relevés, confirmations ou factures pour chaque opération."
+      },
       "deadline": "2027-06-08",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "money",
       "administrator": "KPMG",
-      "claimURL": "https://goldandsilversettlement.kpmg.ca"
+      "claimURL": "https://goldandsilversettlement.kpmg.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "investor",
+        "gold or silver"
+      ],
+      "maxPayout": null
     },
     {
       "id": "fiat-500-door-handles",
-      "title": { "en": "Fiat 500 Door Handles (Quebec)", "fr": "Poignées de portes Fiat 500 (Québec)" },
-      "eligibility": { "en": "You bought or leased a 2012–2019 Fiat 500 in Quebec and a door handle is jammed or broken, or you paid to fix one.", "fr": "Vous avez acheté ou loué une Fiat 500 2012–2019 au Québec et une poignée est coincée ou brisée, ou vous avez payé pour la réparer." },
-      "payout": { "en": "Free repair, or reimbursement of parts, labour and taxes you paid.", "fr": "Réparation gratuite, ou remboursement des pièces, de la main-d'œuvre et des taxes payées." },
-      "proof": { "en": "No proof for the repair program. Reimbursement needs invoices or receipts.", "fr": "Aucune preuve pour le programme de réparation. Le remboursement exige des factures." },
+      "title": {
+        "en": "Fiat 500 Door Handles (Quebec)",
+        "fr": "Poignées de portes Fiat 500 (Québec)"
+      },
+      "eligibility": {
+        "en": "You bought or leased a 2012–2019 Fiat 500 in Quebec and a door handle is jammed or broken, or you paid to fix one.",
+        "fr": "Vous avez acheté ou loué une Fiat 500 2012–2019 au Québec et une poignée est coincée ou brisée, ou vous avez payé pour la réparer."
+      },
+      "payout": {
+        "en": "Free repair, or reimbursement of parts, labour and taxes you paid.",
+        "fr": "Réparation gratuite, ou remboursement des pièces, de la main-d'œuvre et des taxes payées."
+      },
+      "proof": {
+        "en": "No proof for the repair program. Reimbursement needs invoices or receipts.",
+        "fr": "Aucune preuve pour le programme de réparation. Le remboursement exige des factures."
+      },
       "deadline": "2027-06-11",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "QC",
       "excludes": [],
       "category": "auto",
       "administrator": "Concilia Services",
-      "claimURL": "https://fiat500doorhandlesettlement.ca"
+      "claimURL": "https://fiat500doorhandlesettlement.ca",
+      "regions": [
+        "QC"
+      ],
+      "tags": [
+        "Fiat"
+      ],
+      "maxPayout": null
     },
     {
       "id": "manitoba-jail-segregation",
-      "title": { "en": "Manitoba Provincial Jail Segregation", "fr": "Isolement dans les prisons provinciales du Manitoba" },
-      "eligibility": { "en": "Held in segregation in a Manitoba provincial jail as a youth (2006–2026), or as an adult (2012–2026) for 15+ straight days or with a serious mental illness.", "fr": "Placé en isolement dans une prison provinciale du Manitoba, jeune (2006–2026) ou adulte (2012–2026), pendant 15 jours consécutifs ou plus ou avec une maladie mentale grave." },
-      "payout": { "en": "$3,000 to $9,000 base, up to $100,000 with harms awards.", "fr": "De 3 000 $ à 9 000 $ de base, jusqu'à 100 000 $ avec indemnités." },
-      "proof": { "en": "No proof needed for the base payments.", "fr": "Aucune preuve requise pour les paiements de base." },
+      "title": {
+        "en": "Manitoba Provincial Jail Segregation",
+        "fr": "Isolement dans les prisons provinciales du Manitoba"
+      },
+      "eligibility": {
+        "en": "Held in segregation in a Manitoba provincial jail as a youth (2006–2026), or as an adult (2012–2026) for 15+ straight days or with a serious mental illness.",
+        "fr": "Placé en isolement dans une prison provinciale du Manitoba, jeune (2006–2026) ou adulte (2012–2026), pendant 15 jours consécutifs ou plus ou avec une maladie mentale grave."
+      },
+      "payout": {
+        "en": "$3,000 to $9,000 base, up to $100,000 with harms awards.",
+        "fr": "De 3 000 $ à 9 000 $ de base, jusqu'à 100 000 $ avec indemnités."
+      },
+      "proof": {
+        "en": "No proof needed for the base payments.",
+        "fr": "Aucune preuve requise pour les paiements de base."
+      },
       "deadline": "2027-08-24",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "MB",
       "excludes": [],
       "category": "government",
       "administrator": "Proactio",
-      "claimURL": "https://mbsegregation.proactio.ca/en-US/"
+      "claimURL": "https://mbsegregation.proactio.ca/en-US/",
+      "regions": [
+        "MB"
+      ],
+      "tags": [],
+      "maxPayout": 100000
     },
     {
       "id": "tobacco-pcc",
-      "title": { "en": "Tobacco Settlement (Pan-Canadian Plan)", "fr": "Règlement sur le tabac (Plan pancanadien)" },
-      "eligibility": { "en": "Canadian residents who smoked at least 12 pack-years of Canadian brands sold before Nov 20, 1998 and were diagnosed with lung cancer, throat cancer or severe COPD between Mar 8, 2015 and Mar 8, 2019. Estates may claim.", "fr": "Résidents canadiens ayant fumé au moins 12 paquets-années de marques canadiennes vendues avant le 20 nov. 1998 et ayant reçu un diagnostic de cancer du poumon, de la gorge ou de MPOC grave entre le 8 mars 2015 et le 8 mars 2019. Les successions peuvent réclamer." },
-      "payout": { "en": "About $14,400 to $60,000, set after the deadline.", "fr": "Environ 14 400 $ à 60 000 $, fixé après la date limite." },
-      "proof": { "en": "Medical records confirming the diagnosis. Free help is available from the plan's agent.", "fr": "Dossiers médicaux confirmant le diagnostic. Aide gratuite offerte par l'agent du plan." },
+      "title": {
+        "en": "Tobacco Settlement (Pan-Canadian Plan)",
+        "fr": "Règlement sur le tabac (Plan pancanadien)"
+      },
+      "eligibility": {
+        "en": "Canadian residents who smoked at least 12 pack-years of Canadian brands sold before Nov 20, 1998 and were diagnosed with lung cancer, throat cancer or severe COPD between Mar 8, 2015 and Mar 8, 2019. Estates may claim.",
+        "fr": "Résidents canadiens ayant fumé au moins 12 paquets-années de marques canadiennes vendues avant le 20 nov. 1998 et ayant reçu un diagnostic de cancer du poumon, de la gorge ou de MPOC grave entre le 8 mars 2015 et le 8 mars 2019. Les successions peuvent réclamer."
+      },
+      "payout": {
+        "en": "About $14,400 to $60,000, set after the deadline.",
+        "fr": "Environ 14 400 $ à 60 000 $, fixé après la date limite."
+      },
+      "proof": {
+        "en": "Medical records confirming the diagnosis. Free help is available from the plan's agent.",
+        "fr": "Dossiers médicaux confirmant le diagnostic. Aide gratuite offerte par l'agent du plan."
+      },
       "deadline": "2027-09-03",
       "noReceipts": false,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "health",
       "administrator": "Epiq (Tobacco Claims Canada)",
-      "claimURL": "https://www.tobaccoclaimscanada.ca"
+      "claimURL": "https://www.tobaccoclaimscanada.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "smoker"
+      ],
+      "maxPayout": 60000
     },
     {
       "id": "vancouver-college-st-thomas-more",
-      "title": { "en": "Vancouver College & St. Thomas More Abuse", "fr": "Vancouver College et St. Thomas More – Sévices" },
-      "eligibility": { "en": "You attended Vancouver College (1976–2013) or St. Thomas More Collegiate (1976–1989) and were abused by a Christian Brother.", "fr": "Vous avez fréquenté Vancouver College (1976–2013) ou St. Thomas More Collegiate (1976–1989) et avez subi des sévices d'un Frère chrétien." },
-      "payout": { "en": "Up to $30,000 through the simplified track; more through the detailed track.", "fr": "Jusqu'à 30 000 $ par le volet simplifié; davantage par le volet détaillé." },
-      "proof": { "en": "No proof for the simplified track. Attach school records if you have them.", "fr": "Aucune preuve pour le volet simplifié. Joignez vos dossiers scolaires si disponibles." },
+      "title": {
+        "en": "Vancouver College & St. Thomas More Abuse",
+        "fr": "Vancouver College et St. Thomas More – Sévices"
+      },
+      "eligibility": {
+        "en": "You attended Vancouver College (1976–2013) or St. Thomas More Collegiate (1976–1989) and were abused by a Christian Brother.",
+        "fr": "Vous avez fréquenté Vancouver College (1976–2013) ou St. Thomas More Collegiate (1976–1989) et avez subi des sévices d'un Frère chrétien."
+      },
+      "payout": {
+        "en": "Up to $30,000 through the simplified track; more through the detailed track.",
+        "fr": "Jusqu'à 30 000 $ par le volet simplifié; davantage par le volet détaillé."
+      },
+      "proof": {
+        "en": "No proof for the simplified track. Attach school records if you have them.",
+        "fr": "Aucune preuve pour le volet simplifié. Joignez vos dossiers scolaires si disponibles."
+      },
       "deadline": "2027-09-13",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "BC",
       "excludes": [],
       "category": "survivors",
       "administrator": "Claims Administrator",
-      "claimURL": "https://www.bcchristianbrothersclaims.ca"
+      "claimURL": "https://www.bcchristianbrothersclaims.ca",
+      "regions": [
+        "BC"
+      ],
+      "tags": [],
+      "maxPayout": 30000
     },
     {
       "id": "ontario-training-schools",
-      "title": { "en": "Ontario Training Schools", "fr": "Écoles de formation de l'Ontario" },
-      "eligibility": { "en": "You lived at a listed Ontario Training School (1953–1984), were harmed there, and were alive on Dec 8, 2015.", "fr": "Vous avez résidé dans une école de formation de l'Ontario visée (1953–1984), y avez subi un préjudice et étiez vivant le 8 déc. 2015." },
-      "payout": { "en": "$5,000 for general harm; $7,500 to $100,000 for assault or solitary confinement.", "fr": "5 000 $ pour préjudice général; de 7 500 $ à 100 000 $ pour agression ou isolement." },
-      "proof": { "en": "A signed affirmation and a government photo ID.", "fr": "Une affirmation signée et une pièce d'identité avec photo." },
+      "title": {
+        "en": "Ontario Training Schools",
+        "fr": "Écoles de formation de l'Ontario"
+      },
+      "eligibility": {
+        "en": "You lived at a listed Ontario Training School (1953–1984), were harmed there, and were alive on Dec 8, 2015.",
+        "fr": "Vous avez résidé dans une école de formation de l'Ontario visée (1953–1984), y avez subi un préjudice et étiez vivant le 8 déc. 2015."
+      },
+      "payout": {
+        "en": "$5,000 for general harm; $7,500 to $100,000 for assault or solitary confinement.",
+        "fr": "5 000 $ pour préjudice général; de 7 500 $ à 100 000 $ pour agression ou isolement."
+      },
+      "proof": {
+        "en": "A signed affirmation and a government photo ID.",
+        "fr": "Une affirmation signée et une pièce d'identité avec photo."
+      },
       "deadline": "2027-09-22",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "ON",
       "excludes": [],
       "category": "government",
       "administrator": "Claims Administrator",
-      "claimURL": "https://trainingschoolsclassaction.com/en/claim"
+      "claimURL": "https://trainingschoolsclassaction.com/en/claim",
+      "regions": [
+        "ON"
+      ],
+      "tags": [],
+      "maxPayout": 100000
     },
     {
       "id": "sun-life-metlife-universal-life",
-      "title": { "en": "Sun Life / MetLife Universal Life Policies", "fr": "Polices vie universelle Sun Life / MetLife" },
-      "eligibility": { "en": "You owned a Flexiplus policy, or a Universal Plus policy issued before 1992, sold by MetLife in Canada and later run by Sun Life.", "fr": "Vous déteniez une police Flexiplus, ou Universal Plus émise avant 1992, vendue par MetLife au Canada puis administrée par la Sun Life." },
-      "payout": { "en": "$25 or more per policy, calculated by Sun Life.", "fr": "25 $ ou plus par police, calculé par la Sun Life." },
-      "proof": { "en": "None for former policyholders claiming for themselves.", "fr": "Aucune pour les anciens titulaires qui réclament pour eux-mêmes." },
+      "title": {
+        "en": "Sun Life / MetLife Universal Life Policies",
+        "fr": "Polices vie universelle Sun Life / MetLife"
+      },
+      "eligibility": {
+        "en": "You owned a Flexiplus policy, or a Universal Plus policy issued before 1992, sold by MetLife in Canada and later run by Sun Life.",
+        "fr": "Vous déteniez une police Flexiplus, ou Universal Plus émise avant 1992, vendue par MetLife au Canada puis administrée par la Sun Life."
+      },
+      "payout": {
+        "en": "$25 or more per policy, calculated by Sun Life.",
+        "fr": "25 $ ou plus par police, calculé par la Sun Life."
+      },
+      "proof": {
+        "en": "None for former policyholders claiming for themselves.",
+        "fr": "Aucune pour les anciens titulaires qui réclament pour eux-mêmes."
+      },
       "deadline": "2027-11-28",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "money",
       "administrator": "CA2 Inc.",
-      "claimURL": "https://www.classaction2.com/sunlife.html"
+      "claimURL": "https://www.classaction2.com/sunlife.html",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [
+        "Sun Life",
+        "MetLife",
+        "life insurance"
+      ],
+      "maxPayout": null
     },
     {
       "id": "first-nations-child-family-services",
-      "title": { "en": "First Nations Child and Family Services", "fr": "Services à l'enfance et à la famille des Premières Nations" },
-      "eligibility": { "en": "First Nations children removed from home on reserve or in the Yukon (1991–2022), and certain parents and grandparents. Other classes open later.", "fr": "Enfants des Premières Nations retirés de leur foyer dans une réserve ou au Yukon (1991–2022), et certains parents et grands-parents. D'autres groupes ouvriront plus tard." },
-      "payout": { "en": "Usually $40,000 or more.", "fr": "Généralement 40 000 $ ou plus." },
-      "proof": { "en": "A copy of government ID, such as a Status Card or driver's licence.", "fr": "Une copie d'une pièce d'identité, comme une carte de statut ou un permis de conduire." },
+      "title": {
+        "en": "First Nations Child and Family Services",
+        "fr": "Services à l'enfance et à la famille des Premières Nations"
+      },
+      "eligibility": {
+        "en": "First Nations children removed from home on reserve or in the Yukon (1991–2022), and certain parents and grandparents. Other classes open later.",
+        "fr": "Enfants des Premières Nations retirés de leur foyer dans une réserve ou au Yukon (1991–2022), et certains parents et grands-parents. D'autres groupes ouvriront plus tard."
+      },
+      "payout": {
+        "en": "Usually $40,000 or more.",
+        "fr": "Généralement 40 000 $ ou plus."
+      },
+      "proof": {
+        "en": "A copy of government ID, such as a Status Card or driver's licence.",
+        "fr": "Une copie d'une pièce d'identité, comme une carte de statut ou un permis de conduire."
+      },
       "deadline": "2028-03-10",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "indigenous",
       "administrator": "Deloitte",
-      "claimURL": "https://www.fnchildclaims.ca"
+      "claimURL": "https://www.fnchildclaims.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [],
+      "maxPayout": null
     },
     {
       "id": "federal-indian-hospitals",
-      "title": { "en": "Federal Indian Hospitals", "fr": "Hôpitaux fédéraux pour Autochtones" },
-      "eligibility": { "en": "You were admitted to one of 33 Federal Indian Hospitals (1936–1981) and suffered abuse there.", "fr": "Vous avez été admis dans l'un des 33 hôpitaux fédéraux pour Autochtones (1936–1981) et y avez subi des sévices." },
-      "payout": { "en": "$10,000 to $200,000 depending on the level of harm.", "fr": "De 10 000 $ à 200 000 $ selon le niveau de préjudice." },
-      "proof": { "en": "Complete and sign the form. Hospital records help but are optional.", "fr": "Remplir et signer le formulaire. Les dossiers médicaux aident mais sont facultatifs." },
+      "title": {
+        "en": "Federal Indian Hospitals",
+        "fr": "Hôpitaux fédéraux pour Autochtones"
+      },
+      "eligibility": {
+        "en": "You were admitted to one of 33 Federal Indian Hospitals (1936–1981) and suffered abuse there.",
+        "fr": "Vous avez été admis dans l'un des 33 hôpitaux fédéraux pour Autochtones (1936–1981) et y avez subi des sévices."
+      },
+      "payout": {
+        "en": "$10,000 to $200,000 depending on the level of harm.",
+        "fr": "De 10 000 $ à 200 000 $ selon le niveau de préjudice."
+      },
+      "proof": {
+        "en": "Complete and sign the form. Hospital records help but are optional.",
+        "fr": "Remplir et signer le formulaire. Les dossiers médicaux aident mais sont facultatifs."
+      },
       "deadline": "2028-07-27",
       "noReceipts": true,
       "pendingApproval": false,
-      "region": "CA",
       "excludes": [],
       "category": "indigenous",
       "administrator": "Claims Administrator",
-      "claimURL": "https://www.ihsettlement.ca"
+      "claimURL": "https://www.ihsettlement.ca",
+      "regions": [
+        "ALL"
+      ],
+      "tags": [],
+      "maxPayout": 200000
     },
     {
       "id": "bc-birth-alerts",
-      "title": { "en": "B.C. Birth Alerts", "fr": "Alertes à la naissance en C.-B." },
-      "eligibility": { "en": "You were the subject of a child welfare Birth Alert sent to a B.C. hospital between May 31, 1980 and May 8, 2026.", "fr": "Vous avez fait l'objet d'une alerte à la naissance envoyée à un hôpital de la C.-B. entre le 31 mai 1980 et le 8 mai 2026." },
-      "payout": { "en": "At least $2,000, plus an added amount for Indigenous class members.", "fr": "Au moins 2 000 $, plus un montant additionnel pour les membres autochtones." },
-      "proof": { "en": "Government ID plus the dates and B.C. hospitals of your births. No proof of the alert needed.", "fr": "Pièce d'identité et dates et hôpitaux de vos accouchements. Aucune preuve de l'alerte requise." },
+      "title": {
+        "en": "B.C. Birth Alerts",
+        "fr": "Alertes à la naissance en C.-B."
+      },
+      "eligibility": {
+        "en": "You were the subject of a child welfare Birth Alert sent to a B.C. hospital between May 31, 1980 and May 8, 2026.",
+        "fr": "Vous avez fait l'objet d'une alerte à la naissance envoyée à un hôpital de la C.-B. entre le 31 mai 1980 et le 8 mai 2026."
+      },
+      "payout": {
+        "en": "At least $2,000, plus an added amount for Indigenous class members.",
+        "fr": "Au moins 2 000 $, plus un montant additionnel pour les membres autochtones."
+      },
+      "proof": {
+        "en": "Government ID plus the dates and B.C. hospitals of your births. No proof of the alert needed.",
+        "fr": "Pièce d'identité et dates et hôpitaux de vos accouchements. Aucune preuve de l'alerte requise."
+      },
       "deadline": null,
       "noReceipts": true,
       "pendingApproval": true,
-      "region": "BC",
       "excludes": [],
       "category": "privacy",
       "administrator": "Claims Administrator",
-      "claimURL": "https://www.BirthAlertsBC.ca/Claims"
+      "claimURL": "https://www.BirthAlertsBC.ca/Claims",
+      "regions": [
+        "BC"
+      ],
+      "tags": [],
+      "maxPayout": null
     }
-  ]
+  ],
+  "country": "CA"
 }

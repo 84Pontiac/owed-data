@@ -1,0 +1,800 @@
+{
+  "version": 2,
+  "country": "US",
+  "updated": "2026-12-21",
+  "settlements": [
+    {
+      "id": "ford-transit-trail",
+      "title": {
+        "en": "Ford Transit Trail Vans"
+      },
+      "eligibility": {
+        "en": "You bought or leased a new Ford Transit Trail before June 1, 2024."
+      },
+      "payout": {
+        "en": "$6,000."
+      },
+      "proof": {
+        "en": "Proof of purchase or lease required."
+      },
+      "deadline": "2027-01-15",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "auto",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://fordtransittrailsettlement.com",
+      "maxPayout": 6000,
+      "tags": [
+        "Ford"
+      ]
+    },
+    {
+      "id": "winix-hepa",
+      "title": {
+        "en": "Winix Air Purifiers"
+      },
+      "eligibility": {
+        "en": "You bought a Winix air purifier or filter marketed as \"True HEPA\" or \"HEPA\" between 2020 and 2026."
+      },
+      "payout": {
+        "en": "Up to $12."
+      },
+      "proof": {
+        "en": "Proof of purchase required."
+      },
+      "deadline": "2027-02-04",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://hepaairfiltersettlement.com",
+      "maxPayout": 12,
+      "tags": [
+        "Winix"
+      ]
+    },
+    {
+      "id": "hyundai-kia-theft",
+      "title": {
+        "en": "Hyundai & Kia Vehicle Theft"
+      },
+      "eligibility": {
+        "en": "You owned or leased certain 2011–2022 Hyundai or Kia vehicles that were stolen or nearly stolen after April 29, 2025."
+      },
+      "payout": {
+        "en": "$375 to $4,500."
+      },
+      "proof": {
+        "en": "Documents about the theft or attempt required."
+      },
+      "deadline": "2027-03-31",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "auto",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://hkmultistateimmobilizersettlement.com/home",
+      "maxPayout": 4500,
+      "tags": [
+        "Hyundai",
+        "Kia"
+      ]
+    },
+    {
+      "id": "hyundai-kia-airbag-units",
+      "title": {
+        "en": "Hyundai & Kia Airbag Control Units"
+      },
+      "eligibility": {
+        "en": "You owned or leased certain Hyundai or Kia models as of April 14, 2025."
+      },
+      "payout": {
+        "en": "Up to $150–$350 or more."
+      },
+      "proof": {
+        "en": "Proof of ownership required."
+      },
+      "deadline": "2027-03-29",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "auto",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://acusettlement.com/hyundaikia",
+      "maxPayout": 350,
+      "tags": [
+        "Hyundai",
+        "Kia"
+      ]
+    },
+    {
+      "id": "toyota-airbag-units",
+      "title": {
+        "en": "Toyota Airbag Control Units"
+      },
+      "eligibility": {
+        "en": "You own or leased certain 2011–2019 Toyota vehicles."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "Proof of ownership required."
+      },
+      "deadline": "2028-12-11",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "auto",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://airbagcontrolunitsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "Toyota"
+      ]
+    },
+    {
+      "id": "toyota-lexus-connectors",
+      "title": {
+        "en": "Toyota & Lexus Hybrid Connectors"
+      },
+      "eligibility": {
+        "en": "You owned, bought or leased certain Toyota or Lexus hybrids with rear motor generator connectors."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "Proof of ownership required."
+      },
+      "deadline": "2028-03-28",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "auto",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://toyotaconnectorsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "Toyota",
+        "Lexus"
+      ]
+    },
+    {
+      "id": "family-dollar-prices",
+      "title": {
+        "en": "Family Dollar Shelf Prices (FTC)"
+      },
+      "eligibility": {
+        "en": "You shopped at Family Dollar between 2023 and October 2026."
+      },
+      "payout": {
+        "en": "$5 gift card."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-05-31",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://fdpricingsettlement.com",
+      "maxPayout": 5,
+      "tags": [
+        "Family Dollar"
+      ]
+    },
+    {
+      "id": "non-bank-atm-fees",
+      "title": {
+        "en": "Non-Bank ATM Fees"
+      },
+      "eligibility": {
+        "en": "You paid a surcharge at a non-bank ATM between 2007 and August 2026."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-02-27",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "money",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://nonbankatmsurchargesettlement.com/home",
+      "maxPayout": null,
+      "tags": [
+        "ATM fees"
+      ]
+    },
+    {
+      "id": "realpage-rent",
+      "title": {
+        "en": "RealPage Rent Price-Fixing"
+      },
+      "eligibility": {
+        "en": "You paid rent at a property that licensed RealPage pricing software between 2018 and 2025."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "Proof of tenancy required."
+      },
+      "deadline": "2027-01-29",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://realpagerentalsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "renter"
+      ]
+    },
+    {
+      "id": "tofurky",
+      "title": {
+        "en": "Tofurky Products"
+      },
+      "eligibility": {
+        "en": "You bought certain Tofurky products between 2020 and November 2026."
+      },
+      "payout": {
+        "en": "Up to $50."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-03-12",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://turtleislandfoodssettlement.com",
+      "maxPayout": 50,
+      "tags": [
+        "Tofurky"
+      ]
+    },
+    {
+      "id": "bigelow-tea-ny",
+      "title": {
+        "en": "Bigelow Tea (New York)"
+      },
+      "eligibility": {
+        "en": "You bought certain Bigelow tea products in New York between February 2020 and August 2021."
+      },
+      "payout": {
+        "en": "Up to $20."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-03-29",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "NY"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://nyteaclassaction.com",
+      "maxPayout": 20,
+      "tags": [
+        "Bigelow Tea"
+      ]
+    },
+    {
+      "id": "bigelow-tea-ca",
+      "title": {
+        "en": "Bigelow Tea (California)"
+      },
+      "eligibility": {
+        "en": "You bought certain Bigelow tea products in California between October 2017 and July 2023."
+      },
+      "payout": {
+        "en": "Up to $20."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-02-08",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "CA"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://teaclassaction.com",
+      "maxPayout": 20,
+      "tags": [
+        "Bigelow Tea"
+      ]
+    },
+    {
+      "id": "tenet-healthcare-privacy",
+      "title": {
+        "en": "Tenet Healthcare Website Privacy"
+      },
+      "eligibility": {
+        "en": "You used Tenet Healthcare websites or patient portals between January 2017 and September 2023."
+      },
+      "payout": {
+        "en": "$16."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-03-15",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://tenetpixelsettlement.com",
+      "maxPayout": 16,
+      "tags": [
+        "Tenet Healthcare",
+        "patient portal"
+      ]
+    },
+    {
+      "id": "coffee-bean-breach",
+      "title": {
+        "en": "Coffee Bean & Tea Leaf Data Breach"
+      },
+      "eligibility": {
+        "en": "Your information was compromised in the April–August 2024 breach."
+      },
+      "payout": {
+        "en": "$25 to $5,075."
+      },
+      "proof": {
+        "en": "No documents for the basic payment; larger amounts need proof of losses."
+      },
+      "deadline": "2027-02-10",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://internationalcoffeesettlement.com",
+      "maxPayout": 5075,
+      "tags": [
+        "Coffee Bean & Tea Leaf",
+        "data breach notice"
+      ]
+    },
+    {
+      "id": "warner-music-breach",
+      "title": {
+        "en": "Warner Music Group Store Breach"
+      },
+      "eligibility": {
+        "en": "Your payment card was exposed on a Warner Music online store between April and August 2020."
+      },
+      "payout": {
+        "en": "$50 or $100."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-01-22",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://wmgdatasettlement.com",
+      "maxPayout": 100,
+      "tags": [
+        "Warner Music",
+        "data breach notice"
+      ]
+    },
+    {
+      "id": "davita-breach",
+      "title": {
+        "en": "DaVita Data Breach"
+      },
+      "eligibility": {
+        "en": "Your information was exposed in the April 2025 DaVita breach."
+      },
+      "payout": {
+        "en": "$50 to $2,550."
+      },
+      "proof": {
+        "en": "No documents for the basic payment; larger amounts need proof of losses."
+      },
+      "deadline": "2027-01-19",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://dvacyberattacksettlement.com",
+      "maxPayout": 2550,
+      "tags": [
+        "DaVita",
+        "data breach notice"
+      ]
+    },
+    {
+      "id": "natera-billing",
+      "title": {
+        "en": "Natera Genetic Test Billing"
+      },
+      "eligibility": {
+        "en": "You were billed above listed amounts for certain Natera prenatal or carrier screening tests between 2019 and 2026."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-05-03",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "health",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://geneticscreeningtestsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "Natera"
+      ]
+    },
+    {
+      "id": "merrill-edge-retirement",
+      "title": {
+        "en": "Merrill Edge Retirement Accounts"
+      },
+      "eligibility": {
+        "en": "You had a Merrill Edge retirement account between December 2016 and March 2020."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "See the official site for what's needed."
+      },
+      "deadline": "2027-03-26",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "money",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://mlretirementaccountlitigation.com",
+      "maxPayout": null,
+      "tags": [
+        "Merrill",
+        "investor"
+      ]
+    },
+    {
+      "id": "vanilla-gift-cards-ca",
+      "title": {
+        "en": "Vanilla Prepaid Gift Cards (California)"
+      },
+      "eligibility": {
+        "en": "You bought or received a non-reloadable Vanilla prepaid card in California between November 2019 and September 2024."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-02-19",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "CA"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://cagiftcardsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "Vanilla gift card"
+      ]
+    },
+    {
+      "id": "spokeo-name-search",
+      "title": {
+        "en": "Spokeo Name Search"
+      },
+      "eligibility": {
+        "en": "Spokeo showed a teaser profile about you, in certain listed states, before you subscribed."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-02-01",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://namesearchclassaction.com",
+      "maxPayout": null,
+      "tags": [
+        "Spokeo"
+      ]
+    },
+    {
+      "id": "johnson-controls-breach",
+      "title": {
+        "en": "Johnson Controls Data Breach"
+      },
+      "eligibility": {
+        "en": "You were notified that your data was involved in the February–September 2023 breach."
+      },
+      "payout": {
+        "en": "$50 to $5,000."
+      },
+      "proof": {
+        "en": "No documents for the basic payment; larger amounts need proof of losses."
+      },
+      "deadline": "2027-02-01",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://johnsoncontrolsdatasettlement.com",
+      "maxPayout": 5000,
+      "tags": [
+        "Johnson Controls",
+        "data breach notice"
+      ]
+    },
+    {
+      "id": "expressvpn-renewals-ca",
+      "title": {
+        "en": "ExpressVPN Auto-Renewals (California)"
+      },
+      "eligibility": {
+        "en": "You paid an ExpressVPN automatic renewal charge in California between 2022 and 2025."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-01-12",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "CA"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://marinvpnsettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "ExpressVPN"
+      ]
+    },
+    {
+      "id": "7tabz",
+      "title": {
+        "en": "7Tabz Products"
+      },
+      "eligibility": {
+        "en": "You bought a 7Tabz product between 2024 and October 2026."
+      },
+      "payout": {
+        "en": "$40 to $185."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-01-22",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://7tabzsettlement.com",
+      "maxPayout": 185,
+      "tags": [
+        "7Tabz"
+      ]
+    },
+    {
+      "id": "buyalerts-texts",
+      "title": {
+        "en": "BuyAlerts Unwanted Texts"
+      },
+      "eligibility": {
+        "en": "You got multiple texts from BuyAlerts after opting out or while on the Do Not Call list, 2022–2026."
+      },
+      "payout": {
+        "en": "Up to $42.16."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-02-16",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://buyalertstcpasettlement.com",
+      "maxPayout": 42,
+      "tags": [
+        "unwanted calls or texts"
+      ]
+    },
+    {
+      "id": "mosquito-squad-voicemails",
+      "title": {
+        "en": "Mosquito Squad Voicemails"
+      },
+      "eligibility": {
+        "en": "You got a prerecorded voicemail from Mosquito Squad between 2019 and 2026."
+      },
+      "payout": {
+        "en": "Up to $3,000."
+      },
+      "proof": {
+        "en": "No documents needed."
+      },
+      "deadline": "2027-01-27",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "privacy",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://mosquitosquadtcpasettlement.com",
+      "maxPayout": 3000,
+      "tags": [
+        "unwanted calls or texts"
+      ]
+    },
+    {
+      "id": "breckenridge-duloxetine",
+      "title": {
+        "en": "Recalled Duloxetine Refunds"
+      },
+      "eligibility": {
+        "en": "You paid out of pocket for recalled Breckenridge duloxetine that you returned after May 22, 2025."
+      },
+      "payout": {
+        "en": "Refund of your costs."
+      },
+      "proof": {
+        "en": "Proof of your costs required."
+      },
+      "deadline": "2028-01-01",
+      "noReceipts": false,
+      "pendingApproval": false,
+      "regions": [
+        "ALL"
+      ],
+      "excludes": [],
+      "category": "health",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://breckenridgefuturerefundprogram.com",
+      "maxPayout": null,
+      "tags": [
+        "duloxetine"
+      ]
+    },
+    {
+      "id": "chichis-margarita",
+      "title": {
+        "en": "Chi-Chi's Margarita Malt Drinks"
+      },
+      "eligibility": {
+        "en": "You bought Chi-Chi's margarita malt beverages in New York or Pennsylvania between 2021 and 2026."
+      },
+      "payout": {
+        "en": "Varies."
+      },
+      "proof": {
+        "en": "No proof of purchase needed."
+      },
+      "deadline": "2027-05-12",
+      "noReceipts": true,
+      "pendingApproval": false,
+      "regions": [
+        "NY",
+        "PA"
+      ],
+      "excludes": [],
+      "category": "consumer",
+      "administrator": "Settlement Administrator",
+      "claimURL": "https://maltbeveragemargaritasettlement.com",
+      "maxPayout": null,
+      "tags": [
+        "Chi-Chi's"
+      ]
+    }
+  ]
+}
